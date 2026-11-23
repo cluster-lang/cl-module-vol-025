@@ -1,0 +1,10 @@
+// cl-df-category-bucket-stage-7301: Test Suite
+import "../dfc_7301.zk"
+
+fn test_run():
+    res := category_hash_7301(123, 45)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-category-bucket-stage-7301!")

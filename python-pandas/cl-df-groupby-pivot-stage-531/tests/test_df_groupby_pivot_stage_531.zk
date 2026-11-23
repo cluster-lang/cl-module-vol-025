@@ -1,0 +1,12 @@
+// cl-df-groupby-pivot-stage-531: Test Suite
+import "../dfp_531.zk"
+
+fn test_run():
+    res := pivot_accum_531(40.0, 4, 10.0)
+    diff := res - 20.6200
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-groupby-pivot-stage-531!")

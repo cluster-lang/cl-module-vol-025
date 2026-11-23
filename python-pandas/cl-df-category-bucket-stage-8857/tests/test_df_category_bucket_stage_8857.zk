@@ -1,0 +1,10 @@
+// cl-df-category-bucket-stage-8857: Test Suite
+import "../dfc_8857.zk"
+
+fn test_run():
+    res := category_hash_8857(123, 45)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-category-bucket-stage-8857!")

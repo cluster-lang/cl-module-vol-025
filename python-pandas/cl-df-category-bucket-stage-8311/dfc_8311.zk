@@ -1,0 +1,6 @@
+// cl-df-category-bucket-stage-8311
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn category_hash_8311(cat_id: int, freq: int) -> int:
+    return ((cat_id * 1664525 + freq + 8311) ^ 1542477365) & 2147483647

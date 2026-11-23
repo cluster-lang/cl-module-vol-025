@@ -1,0 +1,12 @@
+// cl-df-groupby-pivot-stage-2487: Test Suite
+import "../dfp_2487.zk"
+
+fn test_run():
+    res := pivot_accum_2487(40.0, 4, 10.0)
+    diff := res - 59.7400
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-groupby-pivot-stage-2487!")
